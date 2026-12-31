@@ -1,4 +1,4 @@
-# Quick Shuttle Booking System — Flask edition
+# Quick Shuttle Booking System —Flask edition
 
 A 1:1 conversion of the original Node/Express + better-sqlite3 backend to
 Flask + Python's stdlib `sqlite3`. The frontend (`public/`) is untouched
