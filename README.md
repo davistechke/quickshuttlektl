@@ -27,7 +27,7 @@ middleware/auth.py     JWT auth decorator / blueprint-wide auth hook
 routes/                one blueprint per route group (auth, fleet, trips,
                         bookings, sales, parcels, stages, public, mpesa)
 public/                unchanged static frontend (served at "/")
-render.yaml             Render Blueprint — provisions the web service + a
+render.yaml             Render Blueprint — provisions tce + a
                         real managed Postgres database together
 Procfile                `web: gunicorn app:app` (used by Render/Heroku-style
                         hosts that don't read render.yaml's startCommand)
